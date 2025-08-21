@@ -1,0 +1,43 @@
+<mvc:View
+    controllerName="apprestaurant.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <App id="app">
+        <Page title="Restaurantes">
+            <customHeader>
+                <Bar>
+                    <contentMiddle>
+                        <HBox width="300px" justifyContent="SpaceBetween">
+                            <SearchField 
+                                id="searchRestaurants"
+                                placeholder="Buscar restaurante..."
+                                liveChange=".onSearchRestaurant"
+                                width="100%" />
+                            <Select id="filterCity" change=".onFilterCity" width="100px">
+                                <core:Item key="" text="Todas"/>
+                                <core:Item key="Bogotá" text="Bogotá"/>
+                                <core:Item key="Medellín" text="Medellín"/>
+                                <core:Item key="Cali" text="Cali"/>
+                            </Select>
+                        </HBox>
+                    </contentMiddle>
+                    <contentRight>
+                        <Switch id="themeSwitch" change=".onThemeChange"/>
+                    </contentRight>
+                </Bar>
+            </customHeader>
+
+            <content>
+                <List id="restaurantList" items="{restaurantData>/restaurants}">
+                    <StandardListItem
+                        title="{restaurantData>name}"
+                        description="{restaurantData>address}"
+                        type="Navigation"
+                        press=".onSelectRestaurant"/>
+                </List>
+            </content>
+        </Page>
+    </App>
+</mvc:View>

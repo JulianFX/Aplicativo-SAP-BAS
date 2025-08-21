@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0"
+    xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx">
+    <edmx:DataServices m:DataServiceVersion="2.0"
+        xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata">
+
+        <Schema Namespace="ZRESTAURANT_SRV"
+            xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+
+            <!-- ===================== ENTIDADES ===================== -->
+            <EntityType Name="Restaurants">
+                <Key>
+                    <PropertyRef Name="RestaurantID"/>
+                </Key>
+                <Property Name="RestaurantID" Type="Edm.Int32" Nullable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="100"/>
+                <Property Name="Address" Type="Edm.String" MaxLength="200"/>
+                <Property Name="Phone" Type="Edm.String" MaxLength="50"/>
+                <NavigationProperty Name="Categories" Relationship="ZRESTAURANT_SRV.Restaurant_Categories" FromRole="From_Restaurant" ToRole="To_Categories"/>
+            </EntityType>
+
+            <EntityType Name="Categories">
+                <Key>
+                    <PropertyRef Name="CategoryID"/>
+                </Key>
+                <Property Name="CategoryID" Type="Edm.Int32" Nullable="false"/>
+                <Property Name="RestaurantID" Type="Edm.Int32" Nullable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="100"/>
+                <NavigationProperty Name="Products" Relationship="ZRESTAURANT_SRV.Category_Products" FromRole="From_Category" ToRole="To_Products"/>
+            </EntityType>
+
+            <EntityType Name="Products">
+                <Key>
+                    <PropertyRef Name="ProductID"/>
+                </Key>
+                <Property Name="ProductID" Type="Edm.Int32" Nullable="false"/>
+                <Property Name="CategoryID" Type="Edm.Int32" Nullable="false"/>
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="100"/>
+                <Property Name="Description" Type="Edm.String" MaxLength="255"/>
+                <Property Name="Price" Type="Edm.Decimal" Precision="10" Scale="2"/>
+            </EntityType>
+
+            <!-- ===================== ASSOCIATIONS ===================== -->
+            <Association Name="Restaurant_Categories">
+                <End Type="ZRESTAURANT_SRV.Restaurants" Role="From_Restaurant" Multiplicity="1"/>
+                <End Type="ZRESTAURANT_SRV.Categories" Role="To_Categories" Multiplicity="*"/>
+                <ReferentialConstraint>
+                    <Principal Role="From_Restaurant">
+                        <PropertyRef Name="RestaurantID"/>
+                    </Principal>
+                    <Dependent Role="To_Categories">
+                        <PropertyRef Name="RestaurantID"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+
+            <Association Name="Category_Products">
+                <End Type="ZRESTAURANT_SRV.Categories" Role="From_Category" Multiplicity="1"/>
+                <End Type="ZRESTAURANT_SRV.Products" Role="To_Products" Multiplicity="*"/>
+                <ReferentialConstraint>
+                    <Principal Role="From_Category">
+                        <PropertyRef Name="CategoryID"/>
+                    </Principal>
+                    <Dependent Role="To_Products">
+                        <PropertyRef Name="CategoryID"/>
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+
+            <!-- ===================== ENTITY CONTAINERS ===================== -->
+            <EntityContainer Name="ZRESTAURANT_SRV_Entities" m:IsDefaultEntityContainer="true">
+                <EntitySet Name="Restaurants" EntityType="ZRESTAURANT_SRV.Restaurants"/>
+                <EntitySet Name="Categories" EntityType="ZRESTAURANT_SRV.Categories"/>
+                <EntitySet Name="Products" EntityType="ZRESTAURANT_SRV.Products"/>
+
+                <AssociationSet Name="Restaurant_Categories" Association="ZRESTAURANT_SRV.Restaurant_Categories">
+                    <End Role="From_Restaurant" EntitySet="Restaurants"/>
+                    <End Role="To_Categories" EntitySet="Categories"/>
+                </AssociationSet>
+
+                <AssociationSet Name="Category_Products" Association="ZRESTAURANT_SRV.Category_Products">
+                    <End Role="From_Category" EntitySet="Categories"/>
+                    <End Role="To_Products" EntitySet="Products"/>
+                </AssociationSet>
+            </EntityContainer>
+
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

@@ -1,0 +1,66 @@
+<mvc:View
+    controllerName="apprestaurant.controller.Products"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page showNavButton="true" navButtonPress=".onNavBack">
+        
+        <!-- Barra personalizada -->
+        <customHeader>
+            <Bar>
+                <contentLeft>
+                    <Button icon="sap-icon://nav-back" press=".onNavBack"/>
+                </contentLeft>
+                <contentMiddle>
+                    <Title text="Productos"/>
+                </contentMiddle>
+                <contentRight>
+                    <Button text="Agregar" icon="sap-icon://add" press=".onAddProduct"/>
+                </contentRight>
+            </Bar>
+        </customHeader>
+
+        <!-- Lista de productos -->
+        <content>
+            <List id="productList" items="{restaurantData>products}">
+                <CustomListItem>
+                    <HBox fitContainer="true" justifyContent="SpaceBetween" alignItems="Center">
+                        <VBox>
+                            <Text text="{restaurantData>name}" class="sapUiSmallMarginBottom"/>
+                            <Text text="{restaurantData>description}" wrapping="true"/>
+                            <ObjectNumber number="{restaurantData>price}" unit="COP"/>
+                        </VBox>
+                        <MenuButton
+                            icon="sap-icon://overflow"
+                            type="Transparent"
+                            buttonMode="Split"
+                            menu=".onMenuAction">
+                            <menu>
+                                <Menu>
+                                    <MenuItem text="Editar" press=".onEditProduct"/>
+                                    <MenuItem text="Eliminar" press=".onDeleteProduct"/>
+                                </Menu>
+                            </menu>
+                        </MenuButton>
+                    </HBox>
+                </CustomListItem>
+            </List>
+        </content>
+    </Page>
+
+    <!-- Diálogo para agregar producto -->
+    <Dialog id="addDialog" title="Agregar Producto">
+        <VBox class="sapUiSmallMargin">
+            <Input id="inpName" placeholder="Nombre"/>
+            <Input id="inpDesc" placeholder="Descripción"/>
+            <Input id="inpPrice" placeholder="Precio" type="Number"/>
+        </VBox>
+        <beginButton>
+            <Button text="Guardar" press=".onSaveProduct"/>
+        </beginButton>
+        <endButton>
+            <Button text="Cancelar" press=".onCancelAdd"/>
+        </endButton>
+    </Dialog>
+
+</mvc:View>

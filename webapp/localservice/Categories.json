@@ -1,0 +1,102 @@
+[
+  {
+    "CategoryID": 101,
+    "Name": "Entradas",
+    "RestaurantID": 1
+  },
+  {
+    "CategoryID": 102,
+    "Name": "Platos Fuertes",
+    "RestaurantID": 1
+  },
+  {
+    "CategoryID": 103,
+    "Name": "Bebidas",
+    "RestaurantID": 1
+  },
+  {
+    "CategoryID": 104,
+    "Name": "Postres",
+    "RestaurantID": 1
+  },
+  {
+    "CategoryID": 201,
+    "Name": "Entradas",
+    "RestaurantID": 2
+  },
+  {
+    "CategoryID": 202,
+    "Name": "Platos Fuertes",
+    "RestaurantID": 2
+  },
+  {
+    "CategoryID": 203,
+    "Name": "Bebidas",
+    "RestaurantID": 2
+  },
+  {
+    "CategoryID": 204,
+    "Name": "Postres",
+    "RestaurantID": 2
+  },
+  {
+    "CategoryID": 301,
+    "Name": "Entradas",
+    "RestaurantID": 3
+  },
+  {
+    "CategoryID": 302,
+    "Name": "Platos Fuertes",
+    "RestaurantID": 3
+  },
+  {
+    "CategoryID": 303,
+    "Name": "Bebidas",
+    "RestaurantID": 3
+  },
+  {
+    "CategoryID": 304,
+    "Name": "Postres",
+    "RestaurantID": 3
+  },
+  {
+    "CategoryID": 401,
+    "Name": "Entradas",
+    "RestaurantID": 4
+  },
+  {
+    "CategoryID": 402,
+    "Name": "Platos Fuertes",
+    "RestaurantID": 4
+  },
+  {
+    "CategoryID": 403,
+    "Name": "Bebidas",
+    "RestaurantID": 4
+  },
+  {
+    "CategoryID": 404,
+    "Name": "Postres",
+    "RestaurantID": 4
+  },
+  {
+    "CategoryID": 501,
+    "Name": "Entradas",
+    "RestaurantID": 5
+  },
+  {
+    "CategoryID": 502,
+    "Name": "Platos Fuertes",
+    "RestaurantID": 5
+  },
+  {
+    "CategoryID": 503,
+    "Name": "Bebidas",
+    "RestaurantID": 5
+  },
+  {
+    "CategoryID": 504,
+    "Name": "Postres",
+    "RestaurantID": 5
+  }
+]

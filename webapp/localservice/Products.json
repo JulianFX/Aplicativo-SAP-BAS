@@ -1,0 +1,1052 @@
+[
+  {
+    "ProductID": 101101,
+    "Name": "Bruschetta",
+    "Description": "Pan tostado con tomate y albahaca",
+    "Price": 12000,
+    "CategoryID": 101
+  },
+  {
+    "ProductID": 101102,
+    "Name": "Empanadas",
+    "Description": "Empanadas de carne con ají",
+    "Price": 8000,
+    "CategoryID": 101
+  },
+  {
+    "ProductID": 101103,
+    "Name": "Ceviche de camarón",
+    "Description": "Camarón marinado en limón",
+    "Price": 18000,
+    "CategoryID": 101
+  },
+  {
+    "ProductID": 101104,
+    "Name": "Sopa de cebolla",
+    "Description": "Sopa francesa gratinada",
+    "Price": 15000,
+    "CategoryID": 101
+  },
+  {
+    "ProductID": 101105,
+    "Name": "Palitos de queso",
+    "Description": "Mozzarella frita",
+    "Price": 10000,
+    "CategoryID": 101
+  },
+  {
+    "ProductID": 101106,
+    "Name": "Tartar de atún",
+    "Description": "Atún fresco con aguacate",
+    "Price": 22000,
+    "CategoryID": 101
+  },
+  {
+    "ProductID": 102201,
+    "Name": "Lomo al trapo",
+    "Description": "Res cocinada al carbón",
+    "Price": 45000,
+    "CategoryID": 102
+  },
+  {
+    "ProductID": 102202,
+    "Name": "Pasta carbonara",
+    "Description": "Pasta con tocineta y crema",
+    "Price": 30000,
+    "CategoryID": 102
+  },
+  {
+    "ProductID": 102203,
+    "Name": "Pizza margarita",
+    "Description": "Tomate, mozzarella y albahaca",
+    "Price": 28000,
+    "CategoryID": 102
+  },
+  {
+    "ProductID": 102204,
+    "Name": "Cazuela de mariscos",
+    "Description": "Mezcla de mariscos en salsa cremosa",
+    "Price": 42000,
+    "CategoryID": 102
+  },
+  {
+    "ProductID": 102205,
+    "Name": "Hamburguesa clásica",
+    "Description": "Carne 150g con queso cheddar",
+    "Price": 22000,
+    "CategoryID": 102
+  },
+  {
+    "ProductID": 102206,
+    "Name": "Pollo a la plancha",
+    "Description": "Pechuga de pollo con guarnición",
+    "Price": 25000,
+    "CategoryID": 102
+  },
+  {
+    "ProductID": 102207,
+    "Name": "Arroz chaufa",
+    "Description": "Arroz salteado con pollo",
+    "Price": 27000,
+    "CategoryID": 102
+  },
+  {
+    "ProductID": 102208,
+    "Name": "Ensalada César con pollo",
+    "Description": "Lechuga, pollo y aderezo",
+    "Price": 20000,
+    "CategoryID": 102
+  },
+  {
+    "ProductID": 103301,
+    "Name": "Limonada de coco",
+    "Description": "Coco y limón",
+    "Price": 10000,
+    "CategoryID": 103
+  },
+  {
+    "ProductID": 103302,
+    "Name": "Jugo de maracuyá",
+    "Description": "Natural de maracuyá",
+    "Price": 8000,
+    "CategoryID": 103
+  },
+  {
+    "ProductID": 103303,
+    "Name": "Cerveza artesanal",
+    "Description": "Tipo lager",
+    "Price": 12000,
+    "CategoryID": 103
+  },
+  {
+    "ProductID": 103304,
+    "Name": "Café americano",
+    "Description": "Negro sin azúcar",
+    "Price": 6000,
+    "CategoryID": 103
+  },
+  {
+    "ProductID": 103305,
+    "Name": "Capuchino",
+    "Description": "Espresso con espuma de leche",
+    "Price": 8000,
+    "CategoryID": 103
+  },
+  {
+    "ProductID": 103306,
+    "Name": "Té verde helado",
+    "Description": "Té con hielo y limón",
+    "Price": 7000,
+    "CategoryID": 103
+  },
+  {
+    "ProductID": 103307,
+    "Name": "Chocolate caliente",
+    "Description": "Espeso colombiano",
+    "Price": 9000,
+    "CategoryID": 103
+  },
+  {
+    "ProductID": 103308,
+    "Name": "Agua mineral",
+    "Description": "Con o sin gas",
+    "Price": 5000,
+    "CategoryID": 103
+  },
+  {
+    "ProductID": 104401,
+    "Name": "Tiramisú",
+    "Description": "Café y cacao",
+    "Price": 15000,
+    "CategoryID": 104
+  },
+  {
+    "ProductID": 104402,
+    "Name": "Cheesecake de frutos rojos",
+    "Description": "Con salsa de frutos rojos",
+    "Price": 16000,
+    "CategoryID": 104
+  },
+  {
+    "ProductID": 104403,
+    "Name": "Helado artesanal",
+    "Description": "Tres sabores",
+    "Price": 12000,
+    "CategoryID": 104
+  },
+  {
+    "ProductID": 104404,
+    "Name": "Brownie con helado",
+    "Description": "Brownie y vainilla",
+    "Price": 14000,
+    "CategoryID": 104
+  },
+  {
+    "ProductID": 104405,
+    "Name": "Flan de caramelo",
+    "Description": "Flan casero",
+    "Price": 10000,
+    "CategoryID": 104
+  },
+  {
+    "ProductID": 104406,
+    "Name": "Mousse de maracuyá",
+    "Description": "Fruta fresca",
+    "Price": 13000,
+    "CategoryID": 104
+  },
+  {
+    "ProductID": 104407,
+    "Name": "Torta de chocolate",
+    "Description": "Bizcocho con ganache",
+    "Price": 14000,
+    "CategoryID": 104
+  },
+  {
+    "ProductID": 104408,
+    "Name": "Crema catalana",
+    "Description": "Caramelo crujiente",
+    "Price": 15000,
+    "CategoryID": 104
+  },
+  {
+    "ProductID": 201101,
+    "Name": "Bruschetta",
+    "Description": "Pan tostado con tomate y albahaca",
+    "Price": 12000,
+    "CategoryID": 201
+  },
+  {
+    "ProductID": 201102,
+    "Name": "Empanadas",
+    "Description": "Empanadas de carne con ají",
+    "Price": 8000,
+    "CategoryID": 201
+  },
+  {
+    "ProductID": 201103,
+    "Name": "Ceviche de camarón",
+    "Description": "Camarón marinado en limón",
+    "Price": 18000,
+    "CategoryID": 201
+  },
+  {
+    "ProductID": 201104,
+    "Name": "Sopa de cebolla",
+    "Description": "Sopa francesa gratinada",
+    "Price": 15000,
+    "CategoryID": 201
+  },
+  {
+    "ProductID": 201105,
+    "Name": "Palitos de queso",
+    "Description": "Mozzarella frita",
+    "Price": 10000,
+    "CategoryID": 201
+  },
+  {
+    "ProductID": 201106,
+    "Name": "Tartar de atún",
+    "Description": "Atún fresco con aguacate",
+    "Price": 22000,
+    "CategoryID": 201
+  },
+  {
+    "ProductID": 202201,
+    "Name": "Lomo al trapo",
+    "Description": "Res cocinada al carbón",
+    "Price": 45000,
+    "CategoryID": 202
+  },
+  {
+    "ProductID": 202202,
+    "Name": "Pasta carbonara",
+    "Description": "Pasta con tocineta y crema",
+    "Price": 30000,
+    "CategoryID": 202
+  },
+  {
+    "ProductID": 202203,
+    "Name": "Pizza margarita",
+    "Description": "Tomate, mozzarella y albahaca",
+    "Price": 28000,
+    "CategoryID": 202
+  },
+  {
+    "ProductID": 202204,
+    "Name": "Cazuela de mariscos",
+    "Description": "Mezcla de mariscos en salsa cremosa",
+    "Price": 42000,
+    "CategoryID": 202
+  },
+  {
+    "ProductID": 202205,
+    "Name": "Hamburguesa clásica",
+    "Description": "Carne 150g con queso cheddar",
+    "Price": 22000,
+    "CategoryID": 202
+  },
+  {
+    "ProductID": 202206,
+    "Name": "Pollo a la plancha",
+    "Description": "Pechuga de pollo con guarnición",
+    "Price": 25000,
+    "CategoryID": 202
+  },
+  {
+    "ProductID": 202207,
+    "Name": "Arroz chaufa",
+    "Description": "Arroz salteado con pollo",
+    "Price": 27000,
+    "CategoryID": 202
+  },
+  {
+    "ProductID": 202208,
+    "Name": "Ensalada César con pollo",
+    "Description": "Lechuga, pollo y aderezo",
+    "Price": 20000,
+    "CategoryID": 202
+  },
+  {
+    "ProductID": 203301,
+    "Name": "Limonada de coco",
+    "Description": "Coco y limón",
+    "Price": 10000,
+    "CategoryID": 203
+  },
+  {
+    "ProductID": 203302,
+    "Name": "Jugo de maracuyá",
+    "Description": "Natural de maracuyá",
+    "Price": 8000,
+    "CategoryID": 203
+  },
+  {
+    "ProductID": 203303,
+    "Name": "Cerveza artesanal",
+    "Description": "Tipo lager",
+    "Price": 12000,
+    "CategoryID": 203
+  },
+  {
+    "ProductID": 203304,
+    "Name": "Café americano",
+    "Description": "Negro sin azúcar",
+    "Price": 6000,
+    "CategoryID": 203
+  },
+  {
+    "ProductID": 203305,
+    "Name": "Capuchino",
+    "Description": "Espresso con espuma de leche",
+    "Price": 8000,
+    "CategoryID": 203
+  },
+  {
+    "ProductID": 203306,
+    "Name": "Té verde helado",
+    "Description": "Té con hielo y limón",
+    "Price": 7000,
+    "CategoryID": 203
+  },
+  {
+    "ProductID": 203307,
+    "Name": "Chocolate caliente",
+    "Description": "Espeso colombiano",
+    "Price": 9000,
+    "CategoryID": 203
+  },
+  {
+    "ProductID": 203308,
+    "Name": "Agua mineral",
+    "Description": "Con o sin gas",
+    "Price": 5000,
+    "CategoryID": 203
+  },
+  {
+    "ProductID": 204401,
+    "Name": "Tiramisú",
+    "Description": "Café y cacao",
+    "Price": 15000,
+    "CategoryID": 204
+  },
+  {
+    "ProductID": 204402,
+    "Name": "Cheesecake de frutos rojos",
+    "Description": "Con salsa de frutos rojos",
+    "Price": 16000,
+    "CategoryID": 204
+  },
+  {
+    "ProductID": 204403,
+    "Name": "Helado artesanal",
+    "Description": "Tres sabores",
+    "Price": 12000,
+    "CategoryID": 204
+  },
+  {
+    "ProductID": 204404,
+    "Name": "Brownie con helado",
+    "Description": "Brownie y vainilla",
+    "Price": 14000,
+    "CategoryID": 204
+  },
+  {
+    "ProductID": 204405,
+    "Name": "Flan de caramelo",
+    "Description": "Flan casero",
+    "Price": 10000,
+    "CategoryID": 204
+  },
+  {
+    "ProductID": 204406,
+    "Name": "Mousse de maracuyá",
+    "Description": "Fruta fresca",
+    "Price": 13000,
+    "CategoryID": 204
+  },
+  {
+    "ProductID": 204407,
+    "Name": "Torta de chocolate",
+    "Description": "Bizcocho con ganache",
+    "Price": 14000,
+    "CategoryID": 204
+  },
+  {
+    "ProductID": 204408,
+    "Name": "Crema catalana",
+    "Description": "Caramelo crujiente",
+    "Price": 15000,
+    "CategoryID": 204
+  },
+  {
+    "ProductID": 301101,
+    "Name": "Bruschetta",
+    "Description": "Pan tostado con tomate y albahaca",
+    "Price": 12000,
+    "CategoryID": 301
+  },
+  {
+    "ProductID": 301102,
+    "Name": "Empanadas",
+    "Description": "Empanadas de carne con ají",
+    "Price": 8000,
+    "CategoryID": 301
+  },
+  {
+    "ProductID": 301103,
+    "Name": "Ceviche de camarón",
+    "Description": "Camarón marinado en limón",
+    "Price": 18000,
+    "CategoryID": 301
+  },
+  {
+    "ProductID": 301104,
+    "Name": "Sopa de cebolla",
+    "Description": "Sopa francesa gratinada",
+    "Price": 15000,
+    "CategoryID": 301
+  },
+  {
+    "ProductID": 301105,
+    "Name": "Palitos de queso",
+    "Description": "Mozzarella frita",
+    "Price": 10000,
+    "CategoryID": 301
+  },
+  {
+    "ProductID": 301106,
+    "Name": "Tartar de atún",
+    "Description": "Atún fresco con aguacate",
+    "Price": 22000,
+    "CategoryID": 301
+  },
+  {
+    "ProductID": 302201,
+    "Name": "Lomo al trapo",
+    "Description": "Res cocinada al carbón",
+    "Price": 45000,
+    "CategoryID": 302
+  },
+  {
+    "ProductID": 302202,
+    "Name": "Pasta carbonara",
+    "Description": "Pasta con tocineta y crema",
+    "Price": 30000,
+    "CategoryID": 302
+  },
+  {
+    "ProductID": 302203,
+    "Name": "Pizza margarita",
+    "Description": "Tomate, mozzarella y albahaca",
+    "Price": 28000,
+    "CategoryID": 302
+  },
+  {
+    "ProductID": 302204,
+    "Name": "Cazuela de mariscos",
+    "Description": "Mezcla de mariscos en salsa cremosa",
+    "Price": 42000,
+    "CategoryID": 302
+  },
+  {
+    "ProductID": 302205,
+    "Name": "Hamburguesa clásica",
+    "Description": "Carne 150g con queso cheddar",
+    "Price": 22000,
+    "CategoryID": 302
+  },
+  {
+    "ProductID": 302206,
+    "Name": "Pollo a la plancha",
+    "Description": "Pechuga de pollo con guarnición",
+    "Price": 25000,
+    "CategoryID": 302
+  },
+  {
+    "ProductID": 302207,
+    "Name": "Arroz chaufa",
+    "Description": "Arroz salteado con pollo",
+    "Price": 27000,
+    "CategoryID": 302
+  },
+  {
+    "ProductID": 302208,
+    "Name": "Ensalada César con pollo",
+    "Description": "Lechuga, pollo y aderezo",
+    "Price": 20000,
+    "CategoryID": 302
+  },
+  {
+    "ProductID": 303301,
+    "Name": "Limonada de coco",
+    "Description": "Coco y limón",
+    "Price": 10000,
+    "CategoryID": 303
+  },
+  {
+    "ProductID": 303302,
+    "Name": "Jugo de maracuyá",
+    "Description": "Natural de maracuyá",
+    "Price": 8000,
+    "CategoryID": 303
+  },
+  {
+    "ProductID": 303303,
+    "Name": "Cerveza artesanal",
+    "Description": "Tipo lager",
+    "Price": 12000,
+    "CategoryID": 303
+  },
+  {
+    "ProductID": 303304,
+    "Name": "Café americano",
+    "Description": "Negro sin azúcar",
+    "Price": 6000,
+    "CategoryID": 303
+  },
+  {
+    "ProductID": 303305,
+    "Name": "Capuchino",
+    "Description": "Espresso con espuma de leche",
+    "Price": 8000,
+    "CategoryID": 303
+  },
+  {
+    "ProductID": 303306,
+    "Name": "Té verde helado",
+    "Description": "Té con hielo y limón",
+    "Price": 7000,
+    "CategoryID": 303
+  },
+  {
+    "ProductID": 303307,
+    "Name": "Chocolate caliente",
+    "Description": "Espeso colombiano",
+    "Price": 9000,
+    "CategoryID": 303
+  },
+  {
+    "ProductID": 303308,
+    "Name": "Agua mineral",
+    "Description": "Con o sin gas",
+    "Price": 5000,
+    "CategoryID": 303
+  },
+  {
+    "ProductID": 304401,
+    "Name": "Tiramisú",
+    "Description": "Café y cacao",
+    "Price": 15000,
+    "CategoryID": 304
+  },
+  {
+    "ProductID": 304402,
+    "Name": "Cheesecake de frutos rojos",
+    "Description": "Con salsa de frutos rojos",
+    "Price": 16000,
+    "CategoryID": 304
+  },
+  {
+    "ProductID": 304403,
+    "Name": "Helado artesanal",
+    "Description": "Tres sabores",
+    "Price": 12000,
+    "CategoryID": 304
+  },
+  {
+    "ProductID": 304404,
+    "Name": "Brownie con helado",
+    "Description": "Brownie y vainilla",
+    "Price": 14000,
+    "CategoryID": 304
+  },
+  {
+    "ProductID": 304405,
+    "Name": "Flan de caramelo",
+    "Description": "Flan casero",
+    "Price": 10000,
+    "CategoryID": 304
+  },
+  {
+    "ProductID": 304406,
+    "Name": "Mousse de maracuyá",
+    "Description": "Fruta fresca",
+    "Price": 13000,
+    "CategoryID": 304
+  },
+  {
+    "ProductID": 304407,
+    "Name": "Torta de chocolate",
+    "Description": "Bizcocho con ganache",
+    "Price": 14000,
+    "CategoryID": 304
+  },
+  {
+    "ProductID": 304408,
+    "Name": "Crema catalana",
+    "Description": "Caramelo crujiente",
+    "Price": 15000,
+    "CategoryID": 304
+  },
+  {
+    "ProductID": 401101,
+    "Name": "Bruschetta",
+    "Description": "Pan tostado con tomate y albahaca",
+    "Price": 12000,
+    "CategoryID": 401
+  },
+  {
+    "ProductID": 401102,
+    "Name": "Empanadas",
+    "Description": "Empanadas de carne con ají",
+    "Price": 8000,
+    "CategoryID": 401
+  },
+  {
+    "ProductID": 401103,
+    "Name": "Ceviche de camarón",
+    "Description": "Camarón marinado en limón",
+    "Price": 18000,
+    "CategoryID": 401
+  },
+  {
+    "ProductID": 401104,
+    "Name": "Sopa de cebolla",
+    "Description": "Sopa francesa gratinada",
+    "Price": 15000,
+    "CategoryID": 401
+  },
+  {
+    "ProductID": 401105,
+    "Name": "Palitos de queso",
+    "Description": "Mozzarella frita",
+    "Price": 10000,
+    "CategoryID": 401
+  },
+  {
+    "ProductID": 401106,
+    "Name": "Tartar de atún",
+    "Description": "Atún fresco con aguacate",
+    "Price": 22000,
+    "CategoryID": 401
+  },
+  {
+    "ProductID": 402201,
+    "Name": "Lomo al trapo",
+    "Description": "Res cocinada al carbón",
+    "Price": 45000,
+    "CategoryID": 402
+  },
+  {
+    "ProductID": 402202,
+    "Name": "Pasta carbonara",
+    "Description": "Pasta con tocineta y crema",
+    "Price": 30000,
+    "CategoryID": 402
+  },
+  {
+    "ProductID": 402203,
+    "Name": "Pizza margarita",
+    "Description": "Tomate, mozzarella y albahaca",
+    "Price": 28000,
+    "CategoryID": 402
+  },
+  {
+    "ProductID": 402204,
+    "Name": "Cazuela de mariscos",
+    "Description": "Mezcla de mariscos en salsa cremosa",
+    "Price": 42000,
+    "CategoryID": 402
+  },
+  {
+    "ProductID": 402205,
+    "Name": "Hamburguesa clásica",
+    "Description": "Carne 150g con queso cheddar",
+    "Price": 22000,
+    "CategoryID": 402
+  },
+  {
+    "ProductID": 402206,
+    "Name": "Pollo a la plancha",
+    "Description": "Pechuga de pollo con guarnición",
+    "Price": 25000,
+    "CategoryID": 402
+  },
+  {
+    "ProductID": 402207,
+    "Name": "Arroz chaufa",
+    "Description": "Arroz salteado con pollo",
+    "Price": 27000,
+    "CategoryID": 402
+  },
+  {
+    "ProductID": 402208,
+    "Name": "Ensalada César con pollo",
+    "Description": "Lechuga, pollo y aderezo",
+    "Price": 20000,
+    "CategoryID": 402
+  },
+  {
+    "ProductID": 403301,
+    "Name": "Limonada de coco",
+    "Description": "Coco y limón",
+    "Price": 10000,
+    "CategoryID": 403
+  },
+  {
+    "ProductID": 403302,
+    "Name": "Jugo de maracuyá",
+    "Description": "Natural de maracuyá",
+    "Price": 8000,
+    "CategoryID": 403
+  },
+  {
+    "ProductID": 403303,
+    "Name": "Cerveza artesanal",
+    "Description": "Tipo lager",
+    "Price": 12000,
+    "CategoryID": 403
+  },
+  {
+    "ProductID": 403304,
+    "Name": "Café americano",
+    "Description": "Negro sin azúcar",
+    "Price": 6000,
+    "CategoryID": 403
+  },
+  {
+    "ProductID": 403305,
+    "Name": "Capuchino",
+    "Description": "Espresso con espuma de leche",
+    "Price": 8000,
+    "CategoryID": 403
+  },
+  {
+    "ProductID": 403306,
+    "Name": "Té verde helado",
+    "Description": "Té con hielo y limón",
+    "Price": 7000,
+    "CategoryID": 403
+  },
+  {
+    "ProductID": 403307,
+    "Name": "Chocolate caliente",
+    "Description": "Espeso colombiano",
+    "Price": 9000,
+    "CategoryID": 403
+  },
+  {
+    "ProductID": 403308,
+    "Name": "Agua mineral",
+    "Description": "Con o sin gas",
+    "Price": 5000,
+    "CategoryID": 403
+  },
+  {
+    "ProductID": 404401,
+    "Name": "Tiramisú",
+    "Description": "Café y cacao",
+    "Price": 15000,
+    "CategoryID": 404
+  },
+  {
+    "ProductID": 404402,
+    "Name": "Cheesecake de frutos rojos",
+    "Description": "Con salsa de frutos rojos",
+    "Price": 16000,
+    "CategoryID": 404
+  },
+  {
+    "ProductID": 404403,
+    "Name": "Helado artesanal",
+    "Description": "Tres sabores",
+    "Price": 12000,
+    "CategoryID": 404
+  },
+  {
+    "ProductID": 404404,
+    "Name": "Brownie con helado",
+    "Description": "Brownie y vainilla",
+    "Price": 14000,
+    "CategoryID": 404
+  },
+  {
+    "ProductID": 404405,
+    "Name": "Flan de caramelo",
+    "Description": "Flan casero",
+    "Price": 10000,
+    "CategoryID": 404
+  },
+  {
+    "ProductID": 404406,
+    "Name": "Mousse de maracuyá",
+    "Description": "Fruta fresca",
+    "Price": 13000,
+    "CategoryID": 404
+  },
+  {
+    "ProductID": 404407,
+    "Name": "Torta de chocolate",
+    "Description": "Bizcocho con ganache",
+    "Price": 14000,
+    "CategoryID": 404
+  },
+  {
+    "ProductID": 404408,
+    "Name": "Crema catalana",
+    "Description": "Caramelo crujiente",
+    "Price": 15000,
+    "CategoryID": 404
+  },
+  {
+    "ProductID": 501101,
+    "Name": "Bruschetta",
+    "Description": "Pan tostado con tomate y albahaca",
+    "Price": 12000,
+    "CategoryID": 501
+  },
+  {
+    "ProductID": 501102,
+    "Name": "Empanadas",
+    "Description": "Empanadas de carne con ají",
+    "Price": 8000,
+    "CategoryID": 501
+  },
+  {
+    "ProductID": 501103,
+    "Name": "Ceviche de camarón",
+    "Description": "Camarón marinado en limón",
+    "Price": 18000,
+    "CategoryID": 501
+  },
+  {
+    "ProductID": 501104,
+    "Name": "Sopa de cebolla",
+    "Description": "Sopa francesa gratinada",
+    "Price": 15000,
+    "CategoryID": 501
+  },
+  {
+    "ProductID": 501105,
+    "Name": "Palitos de queso",
+    "Description": "Mozzarella frita",
+    "Price": 10000,
+    "CategoryID": 501
+  },
+  {
+    "ProductID": 501106,
+    "Name": "Tartar de atún",
+    "Description": "Atún fresco con aguacate",
+    "Price": 22000,
+    "CategoryID": 501
+  },
+  {
+    "ProductID": 502201,
+    "Name": "Lomo al trapo",
+    "Description": "Res cocinada al carbón",
+    "Price": 45000,
+    "CategoryID": 502
+  },
+  {
+    "ProductID": 502202,
+    "Name": "Pasta carbonara",
+    "Description": "Pasta con tocineta y crema",
+    "Price": 30000,
+    "CategoryID": 502
+  },
+  {
+    "ProductID": 502203,
+    "Name": "Pizza margarita",
+    "Description": "Tomate, mozzarella y albahaca",
+    "Price": 28000,
+    "CategoryID": 502
+  },
+  {
+    "ProductID": 502204,
+    "Name": "Cazuela de mariscos",
+    "Description": "Mezcla de mariscos en salsa cremosa",
+    "Price": 42000,
+    "CategoryID": 502
+  },
+  {
+    "ProductID": 502205,
+    "Name": "Hamburguesa clásica",
+    "Description": "Carne 150g con queso cheddar",
+    "Price": 22000,
+    "CategoryID": 502
+  },
+  {
+    "ProductID": 502206,
+    "Name": "Pollo a la plancha",
+    "Description": "Pechuga de pollo con guarnición",
+    "Price": 25000,
+    "CategoryID": 502
+  },
+  {
+    "ProductID": 502207,
+    "Name": "Arroz chaufa",
+    "Description": "Arroz salteado con pollo",
+    "Price": 27000,
+    "CategoryID": 502
+  },
+  {
+    "ProductID": 502208,
+    "Name": "Ensalada César con pollo",
+    "Description": "Lechuga, pollo y aderezo",
+    "Price": 20000,
+    "CategoryID": 502
+  },
+  {
+    "ProductID": 503301,
+    "Name": "Limonada de coco",
+    "Description": "Coco y limón",
+    "Price": 10000,
+    "CategoryID": 503
+  },
+  {
+    "ProductID": 503302,
+    "Name": "Jugo de maracuyá",
+    "Description": "Natural de maracuyá",
+    "Price": 8000,
+    "CategoryID": 503
+  },
+  {
+    "ProductID": 503303,
+    "Name": "Cerveza artesanal",
+    "Description": "Tipo lager",
+    "Price": 12000,
+    "CategoryID": 503
+  },
+  {
+    "ProductID": 503304,
+    "Name": "Café americano",
+    "Description": "Negro sin azúcar",
+    "Price": 6000,
+    "CategoryID": 503
+  },
+  {
+    "ProductID": 503305,
+    "Name": "Capuchino",
+    "Description": "Espresso con espuma de leche",
+    "Price": 8000,
+    "CategoryID": 503
+  },
+  {
+    "ProductID": 503306,
+    "Name": "Té verde helado",
+    "Description": "Té con hielo y limón",
+    "Price": 7000,
+    "CategoryID": 503
+  },
+  {
+    "ProductID": 503307,
+    "Name": "Chocolate caliente",
+    "Description": "Espeso colombiano",
+    "Price": 9000,
+    "CategoryID": 503
+  },
+  {
+    "ProductID": 503308,
+    "Name": "Agua mineral",
+    "Description": "Con o sin gas",
+    "Price": 5000,
+    "CategoryID": 503
+  },
+  {
+    "ProductID": 504401,
+    "Name": "Tiramisú",
+    "Description": "Café y cacao",
+    "Price": 15000,
+    "CategoryID": 504
+  },
+  {
+    "ProductID": 504402,
+    "Name": "Cheesecake de frutos rojos",
+    "Description": "Con salsa de frutos rojos",
+    "Price": 16000,
+    "CategoryID": 504
+  },
+  {
+    "ProductID": 504403,
+    "Name": "Helado artesanal",
+    "Description": "Tres sabores",
+    "Price": 12000,
+    "CategoryID": 504
+  },
+  {
+    "ProductID": 504404,
+    "Name": "Brownie con helado",
+    "Description": "Brownie y vainilla",
+    "Price": 14000,
+    "CategoryID": 504
+  },
+  {
+    "ProductID": 504405,
+    "Name": "Flan de caramelo",
+    "Description": "Flan casero",
+    "Price": 10000,
+    "CategoryID": 504
+  },
+  {
+    "ProductID": 504406,
+    "Name": "Mousse de maracuyá",
+    "Description": "Fruta fresca",
+    "Price": 13000,
+    "CategoryID": 504
+  },
+  {
+    "ProductID": 504407,
+    "Name": "Torta de chocolate",
+    "Description": "Bizcocho con ganache",
+    "Price": 14000,
+    "CategoryID": 504
+  },
+  {
+    "ProductID": 504408,
+    "Name": "Crema catalana",
+    "Description": "Caramelo crujiente",
+    "Price": 15000,
+    "CategoryID": 504
+  }
+]

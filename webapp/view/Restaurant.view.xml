@@ -1,0 +1,30 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    controllerName="apprestaurant.controller.Restaurant">
+    <Page id="_IDGenPage3" title="Restaurantes">
+        <content>
+            <Table id="_IDGenTable1" items="{/Restaurants}" mode="SingleSelectMaster" itemPress="onSelectRestaurant">
+                <headerToolbar>
+                    <Toolbar id="_IDGenToolbar1">
+                        <Title id="_IDGenTitle1" text="Lista de Restaurantes"/>
+                    </Toolbar>
+                </headerToolbar>
+                <columns>
+                    <Column id="_IDGenColumn4"><Text id="_IDGenText8" text="ID"/></Column>
+                    <Column id="_IDGenColumn5"><Text id="_IDGenText9" text="Nombre"/></Column>
+                    <Column id="_IDGenColumn6"><Text id="_IDGenText10" text="Dirección"/></Column>
+                </columns>
+                <items>
+                    <ColumnListItem id="_IDGenColumnListItem1" type="Active">
+                        <cells>
+                            <Text id="_IDGenText11" text="{RestaurantID}"/>
+                            <Text id="_IDGenText12" text="{Name}"/>
+                            <Text id="_IDGenText13" text="{Address}"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>

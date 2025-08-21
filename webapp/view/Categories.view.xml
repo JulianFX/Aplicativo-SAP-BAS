@@ -1,0 +1,56 @@
+<mvc:View
+    controllerName="apprestaurant.controller.Categories"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page showNavButton="true" navButtonPress=".onNavBack">
+        <customHeader>
+            <Bar>
+                <contentLeft>
+                    <Button icon="sap-icon://nav-back" press=".onNavBack"/>
+                </contentLeft>
+                <contentMiddle>
+                    <Title text="Categorías"/>
+                </contentMiddle>
+                <contentRight>
+                    <Button text="Agregar" icon="sap-icon://add" press=".onAddCategory"/>
+                </contentRight>
+            </Bar>
+        </customHeader>
+
+        <content>
+            <List items="{restaurantData>categories}" itemPress=".onSelectCategory" mode="SingleSelectMaster">
+                <CustomListItem type="Active">
+                    <HBox fitContainer="true" justifyContent="SpaceBetween" alignItems="Center">
+                        <VBox>
+                            <Text text="{restaurantData>name}" class="sapUiSmallMarginBottom"/>
+                            <Text text="{restaurantData>description}" wrapping="true"/>
+                        </VBox>
+                        <MenuButton icon="sap-icon://overflow" buttonMode="Split">
+                            <menu>
+                                <Menu>
+                                    <MenuItem text="Editar" press=".onEditCategory"/>
+                                    <MenuItem text="Eliminar" press=".onDeleteCategory"/>
+                                </Menu>
+                            </menu>
+                        </MenuButton>
+                    </HBox>
+                </CustomListItem>
+            </List>
+        </content>
+    </Page>
+
+    <!-- Diálogo de categorías -->
+    <Dialog id="catDialog" title="Agregar Categoría">
+        <VBox class="sapUiSmallMargin">
+            <Input id="catName" placeholder="Nombre"/>
+            <Input id="catDesc" placeholder="Descripción"/>
+        </VBox>
+        <beginButton>
+            <Button text="Guardar" press=".onSaveCategory"/>
+        </beginButton>
+        <endButton>
+            <Button text="Cancelar" press=".onCancelCategory"/>
+        </endButton>
+    </Dialog>
+</mvc:View>
